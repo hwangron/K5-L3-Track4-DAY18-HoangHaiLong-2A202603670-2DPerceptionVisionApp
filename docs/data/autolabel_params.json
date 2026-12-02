@@ -1,0 +1,7 @@
+{
+  "model": "yolov8x-worldv2.pt",
+  "prompt": "egg",
+  "conf": 0.14,
+  "iou": 0.5,
+  "imgsz": 1280
+}

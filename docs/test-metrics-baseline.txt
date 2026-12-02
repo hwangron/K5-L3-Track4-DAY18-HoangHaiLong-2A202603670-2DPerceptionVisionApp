@@ -1,0 +1,20 @@
+Kết quả test: Exact-count accuracy = 0.91, MAE = 0.18, mAP50 = 1.000 (11 ảnh, conf = 0.20)
+Cấu hình: baseline zero-shot YOLO-World, prompt "egg"; weights = yolov8x-worldv2.pt (sha256 41e771bfbbb8894dd857f3fef7cac3b3578dffd49fd3547101efa6a606a02a0e); imgsz = 1280; NMS iou = 0.5; IoU ghép = 0.5
+mAP50-95 = 1.000 (model.val split=test, conf=0.001)
+Precision = 1.000, Recall = 0.920, F1 = 0.958 (TP = 23, FP = 0, FN = 2; tổng nhãn = 25, tổng dự đoán = 23)
+Mục tiêu D2: exact-count >= 0.80 (đạt), MAE <= 1.0 (đạt)
+
+image,n_gt,n_pred,tp,fp,fn,count_err
+own_cho_khac_01.jpg,1,1,1,0,0,0
+own_cho_khac_02.jpg,3,1,1,0,2,-2
+own_cho_khac_03.jpg,3,3,3,0,0,0
+own_cho_khac_04.jpg,3,3,3,0,0,0
+own_cho_khac_05.jpg,1,1,1,0,0,0
+own_cho_khac_06.jpg,3,3,3,0,0,0
+own_cho_khac_07.jpg,3,3,3,0,0,0
+own_cho_khac_08.jpg,2,2,2,0,0,0
+own_cho_khac_09.jpg,2,2,2,0,0,0
+own_cho_khac_10.jpg,2,2,2,0,0,0
+own_cho_khac_11.jpg,2,2,2,0,0,0
+
+Ảnh lỗi: baseline_err_01.jpg <- own_cho_khac_02.jpg

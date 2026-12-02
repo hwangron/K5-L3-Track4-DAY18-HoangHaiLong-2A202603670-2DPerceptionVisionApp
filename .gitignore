@@ -6,3 +6,11 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+
+# Lab 18 · egg counter
+data_raw/
+*.heic
+*.HEIC
+.claude/settings.local.json
+# Weights tải tự động (CLIP của YOLO-World, ...)
+weights/
